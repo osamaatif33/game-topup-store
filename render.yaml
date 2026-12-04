@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: topup-store
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm run install:all && npm run build && npm --prefix server run warm:mongo
+    startCommand: npm start
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
