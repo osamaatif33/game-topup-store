@@ -33,7 +33,7 @@ body {
 }
 h1, h2, h3 { margin: 0 0 .4em; }
 a { color: var(--primary-dark); text-decoration: none; }
-main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
+main { width: 100%; max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
 .muted { color: var(--muted); }
 .center { text-align: center; }
 .mono { font-variant-numeric: tabular-nums; }
